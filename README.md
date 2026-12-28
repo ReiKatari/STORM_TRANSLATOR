@@ -65,13 +65,13 @@
 
 <div>
 
-**Python- und PyQt6-Desktop-Werkzeug zur Uebersetzung von Untertiteln, Spielskripten, Lokalisierungsdateien und Bildschirmtexten per OCR.**
+**Python- und PyQt6-Desktop-Werkzeug zur Übersetzung von Untertiteln, Spielskripten, Lokalisierungsdateien und Bildschirmtexten per OCR.**
 
-- Schnelle Bildschirmbereichserfassung mit MSS sowie Bildvorverarbeitung ueber OpenCV, Pillow und NumPy.
-- Duale Texterkennung per OCR mit EasyOCR und Tesseract OCR fuer Spieltext und Oberflaechen.
-- Flexible Uebersetzung ueber mehrere Dienste durch deep-translator und translators.
-- Zweispaltiger Zeileneditor, benutzerdefinierte Glossare und Stapelverarbeitung fuer Untertitel und Lokalisierungsdateien.
-- Moderne Desktop-Oberflaeche auf Basis von PyQt6 und PyQt6-Fluent-Widgets mit settings.json.
+- Schnelle Bildschirmbereichserfassung mit MSS sowie Bildvorverarbeitung über OpenCV, Pillow und NumPy.
+- Duale Texterkennung per OCR mit EasyOCR und Tesseract OCR für Spieltext und Oberflächen.
+- Flexible Übersetzung über mehrere Dienste durch deep-translator und translators.
+- Zweispaltiger Zeileneditor, benutzerdefinierte Glossare und Stapelverarbeitung für Untertitel und Lokalisierungsdateien.
+- Moderne Desktop-Oberfläche auf Basis von PyQt6 und PyQt6-Fluent-Widgets mit settings.json.
 
 Laden Sie Setup.exe oder Portable.zip aus den GitHub Releases herunter oder installieren Sie requirements.txt per pip und starten Sie stormtranslator.py.
 
